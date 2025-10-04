@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://larepubliquedubenin.github.io/cakpomacandjoucossimarius229/sitemap.xml
